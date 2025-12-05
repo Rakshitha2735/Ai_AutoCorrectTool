@@ -1,0 +1,72 @@
+/* Full app background with gradient overlay on image */
+.stApp {
+  background: linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+              url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1470&q=80');
+  background-size: cover;
+  background-position: center;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+/* Centered card-style container */
+
+/* Title style */
+h1.title {
+  color: #29509d;
+  font-size: 2.75rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Subtitle style */
+p.subtitle {
+  color: #4a5568;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Textarea styling */
+textarea {
+  background-color: #fdfdfd !important;
+  border: 1px solid #cbd5e0 !important;
+  border-radius: 10px !important;
+  font-size: 1rem !important;
+  padding: 15px !important;
+  width: 100% !important;
+  resize: vertical;
+}
+
+/* Button styling */
+div.stButton > button {
+  background: linear-gradient(135deg, #2b6cb0, #2c5282);
+  color: white;
+  font-size: 1.1rem;
+  padding: 0.7rem 2rem;
+  border: none;
+  border-radius: 10px;
+  margin-top: 1.5rem;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 5px 20px rgba(43, 108, 176, 0.4);
+  cursor: pointer;
+}
+
+div.stButton > button:hover {
+  background: linear-gradient(135deg, #2c5282, #2a4365);
+  transform: translateY(-2px);
+}
+
+/* Streamlit alert styles */
+.stAlert-success {
+  background-color: #e6fffa;
+  border-left: 6px solid #319795;
+}
+
+.stAlert-warning {
+  background-color: #fffaf0;
+  border-left: 6px solid #dd6b20;
+}
+
+.stAlert-error {
+  background-color: #fff5f5;
+  border-left: 6px solid #e53e3e;
+}
